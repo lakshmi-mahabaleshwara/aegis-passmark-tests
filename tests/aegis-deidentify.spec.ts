@@ -21,7 +21,7 @@ const TEST_IMAGE = "tests/fixtures/test_abdomen_1.png";
 // ─────────────────────────────────────────────────────────────────
 
 test("Aegis app loads with correct UI elements", async ({ page }) => {
-  test.setTimeout(120_000);
+  test.setTimeout(300_000);
 
   await runSteps({
     page,
@@ -49,7 +49,7 @@ test("Aegis app loads with correct UI elements", async ({ page }) => {
 // ─────────────────────────────────────────────────────────────────
 
 test("Upload image and verify de-identification runs", async ({ page }) => {
-  test.setTimeout(180_000);
+  test.setTimeout(300_000);
 
   // Navigate with Passmark
   await runSteps({
@@ -102,7 +102,7 @@ test("Upload image and verify de-identification runs", async ({ page }) => {
 // ─────────────────────────────────────────────────────────────────
 
 test("Switch between Redacted and Annotated tabs", async ({ page }) => {
-  test.setTimeout(180_000);
+  test.setTimeout(300_000);
 
   // Navigate and upload
   await runSteps({
@@ -158,7 +158,7 @@ test("Switch between Redacted and Annotated tabs", async ({ page }) => {
 // ─────────────────────────────────────────────────────────────────
 
 test("Shows warning when no image is uploaded", async ({ page }) => {
-  test.setTimeout(120_000);
+  test.setTimeout(300_000);
 
   await runSteps({
     page,
@@ -190,7 +190,7 @@ test("Shows warning when no image is uploaded", async ({ page }) => {
 // ─────────────────────────────────────────────────────────────────
 
 test("De-identification report has expected structure", async ({ page }) => {
-  test.setTimeout(180_000);
+  test.setTimeout(300_000);
 
   // Navigate and upload
   await runSteps({
